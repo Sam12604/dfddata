@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T20:46:39.368Z",
+  "last_updated": "2026-12-25T20:46:38.694Z",
   "source": "National Highways",
   "road": "A282",
   "count": 2,
@@ -322,9 +322,13 @@
         {
           "start_time": "2027-01-07T22:00:00.000Z",
           "end_time": "2027-01-08T05:30:00.000Z"
+        },
+        {
+          "start_time": "2027-01-08T23:00:00.000Z",
+          "end_time": "2027-01-09T05:30:00.000Z"
         }
       ],
-      "occurrence_count": 4
+      "occurrence_count": 5
     },
     {
       "event_id": "00494016-002",
@@ -896,9 +900,13 @@
         {
           "start_time": "2027-01-07T22:00:00.000Z",
           "end_time": "2027-01-08T05:30:00.000Z"
+        },
+        {
+          "start_time": "2027-01-08T23:00:00.000Z",
+          "end_time": "2027-01-09T06:00:00.000Z"
         }
       ],
-      "occurrence_count": 4
+      "occurrence_count": 5
     }
   ]
 }
